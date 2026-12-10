@@ -72,7 +72,7 @@ Open Charge Map is the global public registry of electric vehicle charging locat
 
 Everything profiled for Open Charge Map is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openchargemap/](https://apis.io/providers/openchargemap/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (18)
 
 - [Open Charge Map POI API](https://apis.io/apis/openchargemap/open-charge-map-poi-api/) — Primary REST API for searching and retrieving EV charging station data (Points of Interest) from the Open Charge Map global registry. Supports geographic…
 - [Open Charge Map Reference Data API](https://apis.io/apis/openchargemap/open-charge-map-reference-data-api/) — REST API endpoint returning core reference data used for interpreting POI results, including connection types, charging levels, operators, countries, status…
@@ -81,8 +81,17 @@ Everything profiled for Open Charge Map is published on APIs.io rather than in t
 - [Open Charge Map Mediaitem API](https://apis.io/apis/openchargemap/openchargemap-mediaitem-api/) — The Mediaitem API from Open Charge Map — 1 operation(s) for mediaitem.
 - [Open Charge Map Poi API](https://apis.io/apis/openchargemap/openchargemap-poi-api/) — The Poi API from Open Charge Map — 1 operation(s) for poi.
 - [Open Charge Map Profile API](https://apis.io/apis/openchargemap/openchargemap-profile-api/) — The Profile API from Open Charge Map — 1 operation(s) for profile.
-- [Open Charge Map Open API](https://apis.io/apis/openchargemap/openchargemap-open-api-api/) — The Open API API from Open Charge Map — 1 operation(s) for open api.
-- [Open Charge Map Reference Data API](https://apis.io/apis/openchargemap/openchargemap-reference-data-api/) — The Reference Data API from Open Charge Map — 1 operation(s) for reference data.
+- [Open Charge Map Cdrs Controller API](https://apis.io/apis/openchargemap/openchargemap-cdrs-controller-api/) — The cdrs-controller API from Open Charge Map, for cdrs-controller.
+- [Open Charge Map Charging Profiles Controller API](https://apis.io/apis/openchargemap/openchargemap-charging-profiles-controller-api/) — The charging-profiles-controller API from Open Charge Map, for charging-profiles-controller.
+- [Open Charge Map Commands Controller API](https://apis.io/apis/openchargemap/openchargemap-commands-controller-api/) — The commands-controller API from Open Charge Map, for commands-controller.
+- [Open Charge Map Credentials Controller API](https://apis.io/apis/openchargemap/openchargemap-credentials-controller-api/) — The credentials-controller API from Open Charge Map, for credentials-controller.
+- [Open Charge Map Locations Controller API](https://apis.io/apis/openchargemap/openchargemap-locations-controller-api/) — The locations-controller API from Open Charge Map, for locations-controller.
+- [Open Charge Map Sessions Controller API](https://apis.io/apis/openchargemap/openchargemap-sessions-controller-api/) — The sessions-controller API from Open Charge Map, for sessions-controller.
+- [Open Charge Map Tariffs Controller API](https://apis.io/apis/openchargemap/openchargemap-tariffs-controller-api/) — The tariffs-controller API from Open Charge Map, for tariffs-controller.
+- [Open Charge Map Tokens Controller API](https://apis.io/apis/openchargemap/openchargemap-tokens-controller-api/) — The tokens-controller API from Open Charge Map, for tokens-controller.
+- [Open Charge Map Versions Controller API](https://apis.io/apis/openchargemap/openchargemap-versions-controller-api/) — The versions-controller API from Open Charge Map, for versions-controller.
+- [Open Charge Map Open API](https://apis.io/apis/openchargemap/openchargemap-open-api-api/) — The Open API API from Open Charge Map, for open api.
+- [Open Charge Map Reference Data API](https://apis.io/apis/openchargemap/openchargemap-reference-data-api/) — The Reference Data API from Open Charge Map, for reference data.
 
 ### Published properties
 
@@ -92,9 +101,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openchargemap Agentic Access](https://apis.io/agentic-access/openchargemap/openchargemap-agentic-access/)
+- [Open Charge Map Agentic Access](https://apis.io/agentic-access/openchargemap/openchargemap-agentic-access/)
 
-#### JSON Schema (20)
+#### JSON Schema (22)
 
 The data models the API reads and writes.
 
@@ -118,6 +127,14 @@ The data models the API reads and writes.
 - [UserCommentType](https://apis.io/schemas/openchargemap/UserCommentType/)
 - [UserInfo](https://apis.io/schemas/openchargemap/UserInfo/)
 - [UserProfile](https://apis.io/schemas/openchargemap/UserProfile/)
+- [CoreReferenceData](https://apis.io/schemas/openchargemap/openchargemap-core-reference-data/)
+- [UserProfile](https://apis.io/schemas/openchargemap/openchargemap-user-profile/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openchargemap Context](https://apis.io/jsonld/openchargemap/openchargemap-context/)
 
 #### Examples (4)
 
@@ -139,36 +156,37 @@ Postman and Open Collection request collections.
 - [Open Charge Map Comment Profile API](https://apis.io/collections/openchargemap/open-openchargemap-profile-api/)
 - [Open Charge Map Comment Referencedata API](https://apis.io/collections/openchargemap/open-openchargemap-referencedata-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Open Charge Map — jsonschema rules](https://apis.io/rules/openchargemap/openchargemap-jsonschema-spectral-rules/)
+- [Open Charge Map API Rules](https://apis.io/rules/openchargemap/openchargemap-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openchargemap Authentication](https://apis.io/security/openchargemap/openchargemap-authentication/)
-- [Openchargemap Domain Security](https://apis.io/security/openchargemap/openchargemap-domain-security/)
+- [Open Charge Map Authentication](https://apis.io/security/openchargemap/openchargemap-authentication/)
+- [Open Charge Map Domain Security](https://apis.io/security/openchargemap/openchargemap-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openchargemap Plans](https://apis.io/plans/openchargemap/openchargemap-plans/)
+- [Open Charge Map Plans](https://apis.io/plans/openchargemap/openchargemap-plans/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openchargemap Rate Limits](https://apis.io/rate-limits/openchargemap/openchargemap-rate-limits/)
+- [Open Charge Map Rate Limits](https://apis.io/rate-limits/openchargemap/openchargemap-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openchargemap Finops](https://apis.io/finops/openchargemap/openchargemap-finops/)
+- [Open Charge Map Finops](https://apis.io/finops/openchargemap/openchargemap-finops/)
 
 ## Where to find this API
 
@@ -176,22 +194,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://openchargemap.org/)
 - [Documentation](https://openchargemap.org/site/develop/api)
+- [API reference](https://openchargemap.org/develop/api)
+- [Sign up](https://openchargemap.org/loginprovider/register)
 - [Terms of service](https://openchargemap.org/site/about/terms)
 
 ## API Evangelist rating
 
-**Kin Score 24.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 49.8 |
+| Contract quality | 56.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 14.3 |
-| Access clarity | 5.3 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 12.8 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 25.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,8 +234,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Energy & Utilities
+**Regulatory alignment 4.9** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openchargemap/](https://apis.io/providers/openchargemap/).
 
