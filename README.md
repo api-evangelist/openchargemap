@@ -103,7 +103,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Open Charge Map Agentic Access](https://apis.io/agentic-access/openchargemap/openchargemap-agentic-access/)
 
-#### JSON Schema (22)
+#### JSON Schema (59)
 
 The data models the API reads and writes.
 
@@ -127,8 +127,12 @@ The data models the API reads and writes.
 - [UserCommentType](https://apis.io/schemas/openchargemap/UserCommentType/)
 - [UserInfo](https://apis.io/schemas/openchargemap/UserInfo/)
 - [UserProfile](https://apis.io/schemas/openchargemap/UserProfile/)
-- [CoreReferenceData](https://apis.io/schemas/openchargemap/openchargemap-core-reference-data/)
-- [UserProfile](https://apis.io/schemas/openchargemap/openchargemap-user-profile/)
+- [ActiveChargingProfile](https://apis.io/schemas/openchargemap/openchargemap-active-charging-profile/)
+- [CDR](https://apis.io/schemas/openchargemap/openchargemap-cdr/)
+- [ChargingPreferences](https://apis.io/schemas/openchargemap/openchargemap-charging-preferences/)
+- [CommandResult](https://apis.io/schemas/openchargemap/openchargemap-command-result/)
+- [Connector](https://apis.io/schemas/openchargemap/openchargemap-connector/)
+- …and 34 more published on APIs.io
 
 #### JSON-LD (1)
 
